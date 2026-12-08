@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<title>Elevator</title>
+</head>
+<body>
+    <main class="app">
+        <section class="building" aria-label="Prédio">
+            <div class="floors">
+                <div class="floor" data-floor="4">
+                <span class="floor-label">4º</span>
+                <button type="button" class="call-btn" data-floor="4" data-direction="down">↓</button>
+                </div>
+                <div class="floor" data-floor="3">
+                    <span class="floor-label">3º</span>
+                    <button type="button" class="call-btn" data-floor="3" data-direction="up" aria-label="Chamar o elevador no 3º andar para subir">↑</button>
+                    <button type="button" class="call-btn" data-floor="3" data-direction="down" aria-label="Chamar o elevador no 3º andar para descer">↓</button>
+                </div>
+                <div class="floor" data-floor="2">
+                    <span class="floor-label">2º</span>
+                    <button type="button" class="call-btn" data-floor="2" data-direction="up" aria-label="Chamar o elevador no 2º andar para subir">↑</button>
+                    <button type="button" class="call-btn" data-floor="2" data-direction="down" aria-label="Chamar o elevador no 2º andar para descer">↓</button>
+                </div>
+                <div class="floor" data-floor="1">
+                    <span class="floor-label">1º</span>
+                    <button type="button" class="call-btn" data-floor="1" data-direction="up" aria-label="Chamar o elevador no 1º andar para subir">↑</button>
+                </div>
+            </div>
+
+            <div class="shaft" aria-hidden="true">
+                <div class="elevator" id="elevator">🛗</div>
+            </div>
+        </section>
+
+        <aside class="panel" aria-label="Painel Elevador">
+            <h2 class="panel-titel">Painel</h2>
+
+            <div class="panel-buttons">
+                <button type="button" class="panel-btn" data-floor="4">4</button>
+                <button type="button" class="panel-btn" data-floor="3">3</button>
+                <button type="button" class="panel-btn" data-floor="2">2</button>
+                <button type="button" class="panel-btn" data-floor="1">1</button>
+            </div>
+            
+            <p class="status" id="status">Parado no 1º andar</p>
+        </aside>
+    </main>
+</body>
+</html>
