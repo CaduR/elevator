@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #1b1f24;
+    color: #f2f2f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.app{
+    display: flex;
+    align-items: flex-start;
+    gap: 48px;
+}
+.building {
+    display: flex;
+    gap: 12;
+    padding: 16px;
+    background: #2a3038;
+    border-radius: 12px;
+}
+.floors {
+    display: flex;
+    flex-direction: column;
+}
+.floor {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 8px;
+    border-bottom: 1px solid #3a424c;
+}
+.floor:last-child {
+    border-bottom: none;
+}
+.shaft {
+    position: relative;
+    width: 90px;
+    background: #11151a;
+    border-radius: 8px;
+}
+.elevator {
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    background: #f2b84b;
+    border-radius: 6px;
+    transition: tranform 0.4 ease;
+}
+.floor-label {
+    width: 28px;
+    font-weight: 600;
+    color: #aab3bf;
+}
+.call-btn {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: 1px solid #4a5563;
+    border-radius: 50%;
+    background: #1f252c;
+    color: #f2f2f2;
+    font-size: 16px;
+    cursor: pointer;
+}
+.call-btn:hover {
+    background: #2f3741;
+}
+.panel {
+    width: 180px;
+    padding: 16px;
+    background: #2a3038;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.panel-title {
+    margin: 0;
+    font-size: 16px;
+    color: #aab3bf;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.panel-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+.panel-btn {
+    height: 44px;
+    border: 1px solid #4a5563;
+    border-radius: 8px;
+    background: #1f252c;
+    color: #f2f2f2;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.panel-btn:hover {
+    background: #2f3741;
+}
+.status {
+    margin: 0;
+    font-size: 14px;
+    color: #8b95a3;
+    text-align: center;
+}
